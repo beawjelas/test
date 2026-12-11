@@ -203,21 +203,24 @@ window.FORM_CONFIG = {
     "STHN015": {
       "oils": [
         "sae_15w_40",
-        "iso_vg68",
-        "sae_140",
+        "sae_10w",
+        "sae_85w_140",
         "xhp_462_moly",
         "grease_ep_2",
+        "coolant_panaoil",
         "coolant_afnac"
       ]
     },
     "STSC017": {
       "oils": [
         "sae_15w_40",
-        "iso_vg68",
-        "sae_140",
+        "sae_10w",
+        "sae_85w_140",
         "xhp_462_moly",
         "grease_ep_2",
-        "coolant_afnac"
+        "coolant_panaoil",
+        "coolant_afnac",
+        "atf_pana"
       ]
     }
   }
